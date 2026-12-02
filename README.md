@@ -35,7 +35,7 @@ most of the manual fitness questions during onboarding. The app works fully with
 **Per-athlete credentials (recommended):** No server-side configuration required — credentials
 are entered per-athlete directly in the app's Settings page.
 
-1. Go to https://intervals.icu/settings
+1. Go to https://intervals.icu/settings 
 2. Under **API Access**, note your **Athlete ID** (starts with `i`, e.g. `i12345`) and **API Key**
 3. Open the athlete's **Settings** tab in the app and enter these under **intervals.icu Connection**
 
